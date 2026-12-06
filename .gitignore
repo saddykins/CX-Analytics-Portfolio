@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Excel/Office lock files
+~$*
+
+# Raw Olist data (public Kaggle dataset, too large for the repo)
+# Download: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+data/raw/
+01_customer_journey_mapping/olist_*_dataset.csv
