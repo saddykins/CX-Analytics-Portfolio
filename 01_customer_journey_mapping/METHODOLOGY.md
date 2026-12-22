@@ -182,7 +182,7 @@ Customers whose order never arrives are the unhappiest group of all, averaging u
 | 2 | 3.2% |
 | 1 | 11.5% |
 
-Reviews cluster at the two extremes, with few in the middle. An average of 4.16 hides the fact that **1 in 9 customers gives 1 star**. Late and broken journeys make up only about 9% of reviewed orders, yet they account for **48% of all 1-star reviews**. The other half of 1-star reviews come from orders that arrived on time, so delivery is not the only cause (for example, product quality or wrong items). Project 02 (Voice of Customer) looks at what those customers wrote.
+Reviews cluster at the two extremes, with few in the middle. An average of 4.16 hides the fact that **1 in 9 customers gives 1 star**. Late and broken journeys make up only about 9% of reviewed orders, yet they account for **48% of all 1-star reviews**. The other half of 1-star reviews come from orders that arrived on time, so delivery is not the only cause (for example, product quality or wrong items). A natural next step is to analyse what those customers wrote.
 
 ## Pain points and the moment of truth
 

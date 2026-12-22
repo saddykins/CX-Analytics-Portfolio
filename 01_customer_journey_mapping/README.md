@@ -74,7 +74,7 @@ Stars lost = reviews affected × stars lost per review.
 
 - **Post-purchase only.** The data has no browsing, cart, returns or customer service events, so those parts of the journey aren't on the map.
 - **Association, not proof of cause.** Late orders score lower, but product type, region or seller may also play a part. **Project 06** tests the drivers of satisfaction with regression.
-- **Half of 1-star reviews are on-time orders.** **Project 02 (Voice of Customer)** reads the review text to find out what else upsets customers.
+- **Half of 1-star reviews are on-time orders.** A natural next step is to analyse the review text to find out what else upsets customers.
 
 ## Files
 
