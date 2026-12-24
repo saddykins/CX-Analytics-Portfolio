@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="Average review score by how early or late the order arrived: about 4.3 when early, 4.0 on the day, then 3.3 at 1–3 days late and 1.7 at 8 or more days late">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="20" y="34" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#191919">Early? Nobody cares. Late? Stars vanish.</text>
+<text x="20" y="58" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#666666">Average review score (1–5) by when the order arrived vs the date promised · 95,824 Olist orders</text>
+<line x1="56" x2="736" y1="330.0" y2="330.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="46" y="334.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">0</text>
+<line x1="56" x2="736" y1="283.2" y2="283.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="46" y="287.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">1</text>
+<line x1="56" x2="736" y1="236.4" y2="236.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="46" y="240.4" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">2</text>
+<line x1="56" x2="736" y1="189.6" y2="189.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="46" y="193.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">3</text>
+<line x1="56" x2="736" y1="142.8" y2="142.8" stroke="#e6e6e6" stroke-width="1"/>
+<text x="46" y="146.8" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">4</text>
+<line x1="56" x2="736" y1="96.0" y2="96.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="46" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">5</text>
+<line x1="396.0" x2="396.0" y1="82" y2="330" stroke="#191919" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="396.0" y="76" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="middle">Promise date</text>
+<text x="226.0" y="76" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="middle">◀ On time or early</text>
+<text x="566.0" y="76" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="middle">Late ▶</text>
+<path d="M86.5,330 V131.82399999999998 Q86.5,127.82399999999998 90.5,127.82399999999998 H106.5 Q110.5,127.82399999999998 110.5,131.82399999999998 V330 Z" fill="#257de0"/>
+<text x="98.5" y="119.82399999999998" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="middle">4.3</text>
+<text x="98.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="middle">15+ days</text>
+<text x="98.5" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">early</text>
+<path d="M171.5,330 V132.292 Q171.5,128.292 175.5,128.292 H191.5 Q195.5,128.292 195.5,132.292 V330 Z" fill="#257de0"/>
+<text x="183.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="middle">8–14 days</text>
+<text x="183.5" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">early</text>
+<path d="M256.5,330 V137.44 Q256.5,133.44 260.5,133.44 H276.5 Q280.5,133.44 280.5,137.44 V330 Z" fill="#257de0"/>
+<text x="268.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="middle">1–7 days</text>
+<text x="268.5" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">early</text>
+<path d="M341.5,330 V144.928 Q341.5,140.928 345.5,140.928 H361.5 Q365.5,140.928 365.5,144.928 V330 Z" fill="#257de0"/>
+<text x="353.5" y="132.928" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="middle">4.0</text>
+<text x="353.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="middle">On the</text>
+<text x="353.5" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">day</text>
+<path d="M426.5,330 V180.028 Q426.5,176.028 430.5,176.028 H446.5 Q450.5,176.028 450.5,180.028 V330 Z" fill="#f47230"/>
+<text x="438.5" y="168.028" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="middle">3.3</text>
+<text x="438.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="middle">1–3 days</text>
+<text x="438.5" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">late</text>
+<path d="M511.5,330 V235.252 Q511.5,231.252 515.5,231.252 H531.5 Q535.5,231.252 535.5,235.252 V330 Z" fill="#f47230"/>
+<text x="523.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="middle">4–7 days</text>
+<text x="523.5" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">late</text>
+<path d="M596.5,330 V255.844 Q596.5,251.844 600.5,251.844 H616.5 Q620.5,251.844 620.5,255.844 V330 Z" fill="#f47230"/>
+<text x="608.5" y="243.844" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="middle">1.7</text>
+<text x="608.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="middle">8–14 days</text>
+<text x="608.5" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">late</text>
+<path d="M681.5,330 V253.036 Q681.5,249.036 685.5,249.036 H701.5 Q705.5,249.036 705.5,253.036 V330 Z" fill="#f47230"/>
+<text x="693.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="middle">15+ days</text>
+<text x="693.5" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">late</text>
+<text x="20" y="400" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#666666">Early by 1 day or 15 days: about the same score. Just 1–3 days late: −0.8 stars. A week late: down to about 2.</text>
+</svg>
